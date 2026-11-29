@@ -4,8 +4,8 @@ pipeline {
   }
 
   environment{
-    KUBELET="v1.37.2"
-    SHA_AMD64="6e9f34d35a40f5b4e0026b98cfaa30b52530d2b3e0dc78a8600ce66ae0552e8966e5db78a360d62908d0fe35ef0f816d6da0e21d0f6bc7f26beba3a3a0b3ecdb"
+    KUBELET="v1.37.3"
+    SHA_AMD64="780a6c91d7918ac55192e0faf5242a4675413a9f21ff187ccb045d7dcce2b31be81ae04731ad390ca34e4d991a5c9e4caea28eab416d78f63eed14afea8d3a74"
 
     IMAGE = "kubelet"
     LOCAL_REGISTRY_IMAGE_LATEST_NAME = "${env.REGISTRY_LOCAL}/${env.IMAGE}:latest"
