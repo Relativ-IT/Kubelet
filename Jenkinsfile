@@ -3,6 +3,10 @@ pipeline {
     label 'Linux && Buildah'
   }
 
+  triggers {
+    githubPush()
+  }
+
   environment{
     KUBELET="v1.38.0"
     SHA_AMD64="28b0741bdfa3e9be25ee10861b42ecd0a942dca0dfac6eb26136a6dcc489c2ac1036cf6f1c1b2dd9c5c452c981039a271fe4b9a97c876ab93c5aa247d54e713d"
